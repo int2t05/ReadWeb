@@ -1,5 +1,7 @@
 # ReadWeb
 
+English | [简体中文](README.zh-CN.md)
+
 [![Verify](https://github.com/int2t05/ReadWeb/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/int2t05/ReadWeb/actions/workflows/verify.yml)
 [![Latest release](https://img.shields.io/github/v/release/int2t05/ReadWeb?display_name=tag)](https://github.com/int2t05/ReadWeb/releases/latest)
 
