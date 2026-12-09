@@ -2,7 +2,7 @@
 
 ReadWeb bundles the following JavaScript packages and their licenses:
 
-- markdown-it 14.3.1 — MIT: [licenses/markdown-it-LICENSE.txt](licenses/markdown-it-LICENSE.txt)
+- markdown-it 14.3.3 — MIT: [licenses/markdown-it-LICENSE.txt](licenses/markdown-it-LICENSE.txt)
 - argparse 2.0.1 — Python-2.0: [licenses/argparse-LICENSE.txt](licenses/argparse-LICENSE.txt)
 - entities 4.5.0 — BSD-2-Clause: [licenses/entities-LICENSE.txt](licenses/entities-LICENSE.txt)
 - linkify-it 5.0.2 — MIT: [licenses/linkify-it-LICENSE.txt](licenses/linkify-it-LICENSE.txt)
